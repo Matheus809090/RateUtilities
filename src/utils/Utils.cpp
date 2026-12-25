@@ -1,4 +1,4 @@
-#include <km7dev.server_api/ServerAPIEvents.hpp>
+#include <ServerAPIEvents.hpp>
 #include "Utils.hpp"
 
 std::string const& Utils::RequestUserAgent = "RateUtilities/" + Mod::get()->getVersion().toNonVString();
