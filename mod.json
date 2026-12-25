@@ -22,7 +22,7 @@
 	"tags": [ "online", "utility", "gdps" ],
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3",
-		"km7dev.server_api": "4.0.0"
+		"km7dev.server_api": "4.1.0"
 	},
 	"settings": {
 		"button-settings": {
